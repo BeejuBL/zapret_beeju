@@ -1,9 +1,0 @@
-# Direct Rockstar sign-in, Social Club and ROS (including subdomains)
-rockstargames.com
-rsg.sc
-rsg.ms
-
-# PURPLE portal - direct HTTPS
-ncpurple.com
-# PURPLE installer and patch CDN - tested direct
-ncupdate.com
