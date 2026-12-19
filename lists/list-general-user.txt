@@ -1,0 +1,18 @@
+# Rockstar Games Launcher - update CDN
+gamedownloads-rockstargames-com.akamaized.net
+
+# FiveM / Cfx.re (including subdomains)
+cfx.re
+fivem.net
+citizenfx.co
+redm.net
+cfx-services.net
+cfx-content.akamaized.net
+cfx-downloads.akamaized.net
+
+# AION 2 / PURPLE - account, client and updates
+plaync.com
+playnccdn.com
+ncsoft.com
+ncsoft.net
+nc.com

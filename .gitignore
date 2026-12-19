@@ -1,0 +1,6 @@
+dist/
+*.zip
+*.log
+*.bak
+Thumbs.db
+Desktop.ini
